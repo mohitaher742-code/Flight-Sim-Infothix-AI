@@ -1,0 +1,6 @@
+{
+  "name": "AeroGlobe Flight Simulator",
+  "description": "Browser-based global-streaming 3D flight simulator powered by CesiumJS, Google Photorealistic 3D Tiles, and Three.js procedural aircraft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
